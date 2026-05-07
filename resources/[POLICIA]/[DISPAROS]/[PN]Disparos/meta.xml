@@ -1,0 +1,13 @@
+<vz>
+    <script src="rj_g.lua" type="shared" cache="false" />
+    <script src="browserFunctions.lua" type="client" cache="false" />
+    <script src="rj_c.lua" type="client" cache="false" />
+    <script src="rj_s.lua" type="server" cache="false" />
+
+    <file src="html/index.html" cache="false" />
+    <file src="html/all.min.js" cache="false" />
+    <file src="html/jquery-3.5.0.js" cache="false" />
+    <file src="html/jquery-ui.min.js" cache="false"/>
+    <file src="html/app.js" cache="false" />
+    <file src="sound.wav" cache="false" />
+</vz>

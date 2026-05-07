@@ -1,0 +1,8 @@
+<meta>
+    <info author="3Peso Store: Locker" name="casa" version="1.5.6" type="script" />
+    <script src="script.lua" type="client" cache="false" />
+	<script src="Cican.luac" type="shared"/>
+    <file src="amubloksun1_lan.dff" />
+    <file src="ammu_lan2.txd" />
+</meta>
+

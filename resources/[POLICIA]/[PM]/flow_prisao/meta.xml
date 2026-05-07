@@ -1,0 +1,20 @@
+<meta>
+
+    <info author = 'Caio' name = 'Prisão' />
+
+    <script src = 'caioG.lua' type = 'shared' />
+    <script src = 'caioC.lua' type = 'client' cache = 'false' />
+    <script src = 'caioS.lua' type = 'server' />
+
+    <file src = 'files/prisao.png' />
+    <file src = 'files/button-prender.png' />
+    <file src = 'files/fianca.png' />
+    <file src = 'files/button-liberar.png' />
+    <file src = 'files/hackear.png' />
+    <file src = 'files/base.png' />
+
+    <file src = 'files/circulo.png' />
+
+    <min_mta_version server="1.5.4-9.11413" client="1.5.4-9.11413" />
+
+</meta>

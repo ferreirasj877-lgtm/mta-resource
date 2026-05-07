@@ -1,0 +1,42 @@
+<meta>
+    <oop>true</oop>
+    <info author="ZiliPT" script="LoginSystemP" version="1" description="Sistema de Login - Etvx Store" />
+    <min_mta_version server="1.5.6-9.18728"></min_mta_version>
+    
+    
+    
+    <script type="shared" cache="false" src="config.lua" />
+    
+    <script type="server" cache="false" src="source/code/s-utils.lua" />
+    <script type="client" cache="false" src="source/code/c-utils.lua" />
+    <script type="client" cache="false" src="source/code/c_etvx.lua" />
+    <script type="server" cache="false" src="source/code/s_etvx.lua" />
+    
+    <file src="assets/images/background.png" />
+    <file src="assets/images/background2.png" />
+    <file src="assets/images/soundwaves.png" />
+    <file src="assets/images/youtube.png" />
+    <file src="assets/images/bg.png" />
+    <file src="assets/images/bg-select.png" />
+    <file src="assets/images/select.png" />
+    <file src="assets/images/remember.png" />
+    <file src="assets/images/play.png" />
+    <file src="assets/images/pass.png" />
+    <file src="assets/images/pause.png" />
+    <file src="assets/images/user.png" />
+    <file src="assets/images/logo.png" />
+    <file src="assets/images/tiktok.png" />
+    <file src="assets/images/discord.png" />
+    <file src="assets/images/accounts.png" />
+    <file src="assets/images/accounts2.png" />
+    <file src="assets/images/rv.png" />
+    <file src="assets/images/rv2.png" />
+    
+    
+    <file src="assets/fonts/Inter-Medium.ttf" />
+    <file src="assets/fonts/Poppins-Regular.ttf" />
+    <file src="assets/fonts/Poppins-Medium.ttf" />
+    <file src="assets/fonts/Poppins-Light.ttf" />
+    <file src="assets/fonts/Poppins-Bold.ttf" />
+    <file src="assets/fonts/Montserrat-Light.ttf" />
+</meta>

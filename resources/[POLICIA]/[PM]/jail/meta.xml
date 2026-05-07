@@ -1,0 +1,19 @@
+<meta>
+	<info author="#Hungria" version="1" type="" name="" description="" />
+	<script src="JS-S.lua" type="server" />
+	<script src="JS-C.lua" type="client" />
+	<file src="data.xml" type="server" />
+	<settings>
+		<setting name='*command' friendlyname='Command To Open Jail Panel' value='jail' desc='Command To Open Jail Panel' group='Genral' />
+	</settings>
+</meta>
+
+-------------------------------------------------------------
+Nao Remova Isto, Esta Mensagem Nao Aparecera No Seu Servidor
+-------------------------------------------------------------
+Acesse : http://themtasan.blogspot.com.br/
+Criador : #Hungria
+Facebook : https://www.facebook.com/themtasan/
+-------------------------------------------------------------
+Nao Remova Isto, Esta Mensagem Nao Aparecera No Seu Servidor
+-------------------------------------------------------------

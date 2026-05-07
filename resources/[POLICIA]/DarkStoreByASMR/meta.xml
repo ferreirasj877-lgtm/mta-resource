@@ -1,0 +1,5 @@
+﻿<meta>
+	<file src="DarkStoreByASMR.txd" />
+	<file src="DarkStoreByASMR.dff" />
+	<script type="client" src="script.lua" />
+</meta>

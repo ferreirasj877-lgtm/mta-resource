@@ -1,0 +1,12 @@
+﻿<meta>
+    <info author="Ganan229#0833" />
+	<script src="sGan.lua" type="server" />
+	<script src="cGan.lua" type="client"/>
+    <script src="Script.lua" type="client" />
+
+    <file src="choque.mp3"/>
+
+    <file src="sw_sheds.txd" />     
+	<file src="factory_door.txd" />
+    <map src="mapa-eletricista.map" dimension="0"></map>
+</meta>

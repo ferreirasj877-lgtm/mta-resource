@@ -1,0 +1,7 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<meta>
+     <info author="MD_SpacerStore" type="misc" name="skin arena" description="" />
+     <script src="script.lua" type="client" />
+     <file src="SpacerStore.txd" cache="false" />
+     <file src="SpacerStore.dff" cache="false" />
+</meta>

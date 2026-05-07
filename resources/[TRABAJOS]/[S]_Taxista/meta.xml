@@ -1,0 +1,10 @@
+<meta>
+    <info author="Ganan229#0833" />
+	<file src="Mission Accomplished.mp3"/>
+    <settings>
+        <setting name="*repairTaxi" value="[true]" friendlyname="Repair Taxi on level up" group="Change only below:" accept="true,false" desc="O taxi deve ser reparado quando o jogador for promovido no emprego de taxista?"></setting>
+		<setting name="*vipACL" value="Vip" friendlyname="ACL Group VIP" group="Change only below:" examples="VIP,Premium,Pay2Win,Omega" desc="Nome exato da ACL Group dos jogadores que sao VIP."></setting>
+    </settings>
+	<script src="sGan.lua" type="server" />
+	<script src="cGan.lua" type="client" />
+</meta>

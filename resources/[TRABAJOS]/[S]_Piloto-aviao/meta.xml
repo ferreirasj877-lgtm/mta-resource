@@ -1,0 +1,5 @@
+<meta>
+    <info author="Ganan229#0833" />
+    <script src="cGan.lua" type="client" cache="false" />
+    <script src="sGan.lua" type="server" cache="false" />
+</meta>

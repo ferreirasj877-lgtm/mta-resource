@@ -1,0 +1,12 @@
+function replaceModel()
+txd = engineLoadTXD('petro.txd',403)
+engineImportTXD(txd,403)
+dff = engineLoadDFF('petro.dff',403)
+engineReplaceModel(dff,403)
+txd = engineLoadTXD('artict3.txd',584)
+engineImportTXD(txd,584)
+dff = engineLoadDFF('artict3.dff',584)
+engineReplaceModel(dff,584)
+end
+addEventHandler ( 'onClientResourceStart', getResourceRootElement(getThisResource()), replaceModel)
+addCommandHandler ( 'reloadcar', replaceModel )

@@ -1,0 +1,9 @@
+<meta>
+
+    <script src='hud.lua' cache='false' type='client'/>
+
+    <file src='assets/vector.png'/>
+    <file src='assets/dinheiro.ttf'/>
+    <file src='assets/pv.ttf'/>
+
+</meta>

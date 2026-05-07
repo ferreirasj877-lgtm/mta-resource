@@ -1,0 +1,7 @@
+﻿<map edf:definitions="editor_main">
+    <object id="object (sw_farment01) (1)" breakable="true" interior="0" collisions="true" alpha="255" model="12921" doublesided="false" scale="1" dimension="0" posX="-709" posY="-2350.3" posZ="42.6" rotX="0" rotY="343.998" rotZ="257.997"></object>
+    <object id="object (sw_logcover) (2)" breakable="true" interior="0" collisions="true" alpha="255" model="3403" doublesided="false" scale="1" dimension="0" posX="-578.09998" posY="-2363.3999" posZ="29.5" rotX="0" rotY="356" rotZ="0"></object>
+    <object id="object (des_oldwattwr_) (4)" breakable="true" interior="0" collisions="true" alpha="255" model="3252" doublesided="false" scale="1" dimension="0" posX="-649.5" posY="-2349.39941" posZ="35" rotX="0" rotY="0" rotZ="0"></object>
+    <object id="object (cxrf_watertwr) (2)" breakable="true" interior="0" collisions="true" alpha="255" model="3286" doublesided="false" scale="1" dimension="0" posX="-684.09998" posY="-2345.8" posZ="40" rotX="0" rotY="0" rotZ="340"></object>
+    <object id="object (trailer2_01) (2)" breakable="true" interior="0" alpha="255" model="3168" doublesided="false" scale="1" dimension="0" posX="-605.59998" posY="-2375.5" posZ="26.5" rotX="356.002" rotY="2.005" rotZ="262.14"></object>
+</map>

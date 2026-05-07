@@ -1,0 +1,14 @@
+<meta>
+
+     <info version="2.0" author="FeniXMTA"/>
+	 <script type="client" cache="false" src="Arquivos/dxEditBox.lua"/>
+     <script type="client" cache="false" src="cFeniXMTA.lua"/>
+     <script type="server" cache="false" src="sFeniXMTA.lua"/>
+	 <script type="client" cache="false" src="identidade.lua"/>
+	 <file src="Files/fonte.ttf" cache = "false" />
+	 <file src="Files/icone.png" cache = "false" />
+	 <file src="Files/button.png" cache = "false" />
+	 <file src="Files/hit.mp3" cache = "false" />
+	 <file src="Arquivos/cuff.txd" cache = "false" />
+	 <file src="Arquivos/cuff.dff" cache = "false" />	 
+</meta>

@@ -1,0 +1,18 @@
+﻿<meta>
+    <info author="Ganan229#0833" />
+	<script src="save.lua" type="server" cache="false" />
+	<script src="sGan.lua" type="server" cache="false" />
+	<script src="cGan.lua" type="client" cache="false" />
+
+	<file src="fonts/font.ttf" cache="false" />
+	<file src="fonts/font1.ttf" cache="false" />
+	<file src="fonts/OpenSans-Bold.ttf" cache="false" />
+	<file src="fonts/fontNick.ttf" cache="false" />
+	
+    <file src="imgs/borda.png" cache="false" />
+
+	<file src="imgs/pag1.png" cache="false" />
+	<file src="imgs/pag2.png" cache="false" />
+
+	<script src="dx_lib/dxGrid.lua" type="client" cache="false" />
+</meta>

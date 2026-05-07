@@ -1,0 +1,4 @@
+<meta>
+    <info author="Jasel YT" version="1.0" name="BaseInstalador" type="misc" />
+    <script src="puerta.lua" type="server"></script>
+</meta>

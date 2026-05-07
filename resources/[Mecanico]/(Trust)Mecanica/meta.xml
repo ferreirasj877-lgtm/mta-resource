@@ -1,0 +1,13 @@
+	<meta>
+	<info author="Trust Store" name="Prisão Modelada" type="script" version="1.0"/>
+    <min_mta_version server="1.5.4-9.11413" />
+
+	<script src="replace.lua" type="shared" cache="false"/>
+
+
+	<file src="1brokenTXD.txd"/>
+	<file src="1brokenDFF.dff"/>
+	<file src="1brokenCOL.col"/>
+    <file src="2brokenTXD.txd"/>
+ 
+</meta>

@@ -1,0 +1,12 @@
+<meta>
+	<info type="script" name="Job de Petrolero" author="LordHenry and FasTriX" version="3.0" description="Empleo de petrolero"></info>
+	<file src="Mission Accomplished.mp3"/>
+    <settings>
+        <setting name="*repairTruck" value="[true]" friendlyname="Repair Truck on level up" group="Change only below:" accept="true,false" desc="¿El camión debe ser reparado cuando el jugador es promovido en el empleo de petrolero?"></setting>
+		<setting name="vipACL" value="Vip" friendlyname="ACL Group VIP" group="Change only below:" examples="VIP,Premium,Pay2Win,Payers" desc="Nombre exacto de ACL Group de los jugadores que son VIP."></setting>
+    </settings>
+	<script src="petrolero_s.lua" type="server" />
+	<script src="petrolero_c.lua" type="client" />
+<script src="ped.lua" type="client" />
+
+</meta>

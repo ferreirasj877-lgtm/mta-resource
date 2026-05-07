@@ -1,0 +1,42 @@
+<meta>
+	<oop>true</oop>
+	<min_mta_version client="1.3.0-9.04431" />
+	<download_priority_group>-2</download_priority_group>
+
+	<script type="client" src="client/Utils.lua"/>
+	<script type="client" src="client/main.lua"/>
+	<script type="client" src="client/Speedometer.lua"/>
+	<script type="client" src="client/exports.lua"/>
+
+	<export type="client" function="setVisible"/>
+	<export type="client" function="setSpeedometerVisible"/>
+
+	<file src="assets/textures/speedometer/circle.png"/>
+	<file src="assets/textures/speedometer/circle1.png"/>
+	<file src="assets/textures/speedometer/circle2.png"/>
+	<file src="assets/textures/speedometer/circle3.png"/>
+	<file src="assets/textures/speedometer/numbers.png"/>
+	<file src="assets/textures/speedometer/mask.png"/>
+
+
+	<file src="assets/textures/speedometer/handheld_false.png"/>
+	<file src="assets/textures/speedometer/handheld_true.png"/>
+	<file src="assets/textures/speedometer/seatbelt_false.png"/>
+	<file src="assets/textures/speedometer/seatbelt_true.png"/>
+	<file src="assets/textures/speedometer/engine_false.png"/>
+	<file src="assets/textures/speedometer/engine_true.png"/>
+	<file src="assets/textures/speedometer/turnright_false.png"/>
+	<file src="assets/textures/speedometer/turnright_true.png"/>
+	<file src="assets/textures/speedometer/turnleft_false.png"/>
+	<file src="assets/textures/speedometer/turnleft_true.png"/>
+	<file src="assets/textures/speedometer/lock_false.png"/>
+	<file src="assets/textures/speedometer/lock_true.png"/>
+	<file src="assets/textures/speedometer/light_false.png"/>
+	<file src="assets/textures/speedometer/light_true.png"/>
+	
+	<file src="assets/mask3d.fx" />
+	<file src="assets/tex_matrix.fx" />
+	<file src="assets/texture3d.fx" />
+
+	<file src="assets/fonts/speed.ttf"/>
+</meta>

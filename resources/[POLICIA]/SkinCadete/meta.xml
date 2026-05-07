@@ -1,0 +1,6 @@
+<meta>
+<info name='skinPoliciaV2' type='misc' />
+<script src='script.lua' type='client' />
+<file src='Policia.txd' />
+<file src='Policia.dff' />
+</meta>

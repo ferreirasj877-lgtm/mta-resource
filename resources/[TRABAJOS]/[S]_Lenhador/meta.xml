@@ -1,0 +1,16 @@
+﻿<meta>
+    <info author="Ganan229#0833" />
+	<script src="sGan.lua" type="server" />
+	<script src="cGan.lua" type="client"/>
+    <file src="alarme.mp3"/>
+    <file src="alarme2.mp3"/>
+
+     <script src="script.lua" type="client" />
+     <file src="578.txd" />
+     <file src="578.dff" />
+
+    <map src="fabrica-madeira-finalizada.map" dimension="0"></map>
+
+    <script src="mapEditorScriptingExtension_s.lua" type="server"></script>
+    <script src="mapEditorScriptingExtension_c.lua" type="client" validate="false"></script>
+</meta>

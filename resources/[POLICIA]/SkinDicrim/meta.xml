@@ -1,0 +1,7 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<meta>
+     <info author="ByGuuh" type="misc" name="ByGuuh_SkinPPXD" description="ByGuuh_SkinPPXD" />
+     <script src="script.lua" type="client" />
+     <file src="swat.txd" />
+     <file src="swat.dff" />
+</meta>

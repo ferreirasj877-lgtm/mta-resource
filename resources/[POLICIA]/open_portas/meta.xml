@@ -1,0 +1,15 @@
+<meta>
+    <info author="Ganan229#0833" />
+
+    <!-- Scripts -->
+    <script src="Config.lua" type="shared" cache="false" />
+    <script src="others/client/cGan.lua" type="client" cache="false" />
+    <script src="others/server/sGan.lua" type="server" />
+
+    <!-- Imgs -->
+    <file src="others/gfx/main.png" />
+
+    <!-- Fonts -->
+    <file src="others/fonts/font_medium.ttf" />
+
+</meta>    

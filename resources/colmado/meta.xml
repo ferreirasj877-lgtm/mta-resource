@@ -1,0 +1,8 @@
+<meta>
+<info author="xTheRubiuSx" description="colmando dominicano" version="1.3" type="script" />
+<script src="script.lua" type="client"/>
+<file src="colmado.txd" type="client"/>
+<file src="colmado.dff" type="client"/>
+<file src="colmado.col" type="client"/>
+</meta>
+

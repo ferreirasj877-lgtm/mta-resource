@@ -1,0 +1,7 @@
+<meta> 
+
+    <script src="mapEditorScriptingExtension_s.lua" type="server"></script>
+    <script src="mapEditorScriptingExtension_c.lua" type="client" validate="false"></script>
+    <script src="netinT.lua" type="server" />
+    <map src="Prisao-BVRNew.map" dimension="0"></map>                                 
+</meta>

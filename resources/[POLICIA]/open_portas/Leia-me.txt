@@ -1,0 +1,31 @@
+Para colocar uma porta e o painel de abrir e fechar mude em dois lugares
+no arquivo Config.lua vc coloca o painel
+no arquivo sGan.lua vc coloca a porta
+
+Para alterar a bind (tecla) que abre e fecha a porta altere no Config.lua entre as aspas ""
+
+Tanto no painel e na porta coloque o mesmo id do objeto para não dar erro
+
+
+Posições >
+X  -- Profundidade
+Y  -- Lados (para direita ou para a esquerda)
+Z  -- Altura
+
+RX  -- Rotação Lateral (direita ou esquerda)
+RY  -- Rotação Frente ou tras (profundidade)
+RZ  -- Girar objeto (rotação °graus) 180 360 90 
+
+
+A sequencia para alterar o painel é - Config.lua
+
+{ID DA PORTA, ACL, DISTANCIA QUE VE O PAINEL, POSIÇÕES DO PAINEL, MODO}
+
+
+Sequencia para para a porta
+
+{ID DA PORTA, ACL, MESMA DISTANCIA DO PAINEL, POSIÇOES DA PORTA, NÃO ALTERE PARA 'TRUE' DEIXE NO FALSE}
+
+
+Lembre-se da ',' (virgula) no final de cada definição tanto no painel tanto na porta para não ter erro
+

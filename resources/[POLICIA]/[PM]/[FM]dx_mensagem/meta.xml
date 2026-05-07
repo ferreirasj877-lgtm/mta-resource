@@ -1,0 +1,5 @@
+<meta> 
+
+    <script src="Dx_Mensagem.lua" type="client" cache ="false" />
+    <file src="font/fonte.ttf" />	
+</meta>

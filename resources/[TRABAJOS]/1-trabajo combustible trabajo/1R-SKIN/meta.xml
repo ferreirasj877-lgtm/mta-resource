@@ -1,0 +1,8 @@
+<meta>
+<info author="FasTriX" description="Camiones" version="1.5" type="script" />
+<script src="client.lua" type="client"/>
+<file src="petro.txd" type="client"/>
+<file src="petro.dff" type="client"/>
+<file src="artict3.txd" type="client"/>
+<file src="artict3.dff" type="client"/>
+</meta> 

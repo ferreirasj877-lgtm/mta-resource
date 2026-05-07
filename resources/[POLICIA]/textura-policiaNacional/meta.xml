@@ -1,0 +1,8 @@
+<meta>
+	<info type="misc" name="Nova DP Convertida por +Breno" author="+Breno" description="Mods para MTA acesse: www.mods-br-mta.blogspot.com.br" version="1.0" />
+        <file src="data/billbrd01_lan.txd" />
+        <file src="data/lanbloke.txd" />
+	<script type="client" src="replace.lua" />
+        <!-- generated with by +Breno -->
+
+</meta>

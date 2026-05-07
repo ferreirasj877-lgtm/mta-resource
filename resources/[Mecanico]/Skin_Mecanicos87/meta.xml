@@ -1,0 +1,7 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<meta>
+     <info author="Créditos: Real Mods MTA" type="misc" name="Skin_Mecanico" description="Skin_Mecanico" />
+     <script src="script.lua" type="client" />
+     <file src="50.txd" />
+     <file src="50.dff" />
+</meta>

@@ -1,0 +1,16 @@
+<meta>
+    <info author="Ganan229#0833" />
+
+	<oop>true</oop>
+	<script src="sGan.lua" type="server" cache="false" />
+	<script src="cGan.lua" type="client" cache="false" />
+    <map src="Mapas/Petroleiro.map" dimension="0"></map>
+    <script src="Mapas/mapEditorScriptingExtension_s.lua" type="server" cache="false" />
+    <script src="Mapas/mapEditorScriptingExtension_c.lua" type="client" validate="false" cache="false" />
+	
+	<settings>
+		<setting name="*vehicleRespawnTime" value="[5000]" friendlyname="Vehicle respawn time" group="Spawnpoint vehicles" desc="Vehicle respawn time after it is taken. Anything below 50 is auto-set to 50" />
+		<setting name="*vehicleExpireTime" value="[15000]" friendlyname="Vehicle expire time" group="Spawnpoint vehicles" desc="Vehicle disappear time after abandoned, timer resets if any player re-enters the vehicle. Anything below 50 is auto-set to 50" />
+	</settings>
+	
+</meta>

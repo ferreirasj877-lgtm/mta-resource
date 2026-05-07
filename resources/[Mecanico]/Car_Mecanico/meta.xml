@@ -1,0 +1,7 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<meta>
+     <info author="Créditos: Real Mods MTA" type="misc" name="Carro_Mecanico" description="Carro_Mecanico" />
+     <script src="script.lua" type="client" />
+     <file src="towtruck.txd" />
+     <file src="towtruck.dff" />
+</meta>

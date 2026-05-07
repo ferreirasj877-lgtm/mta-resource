@@ -1,0 +1,23 @@
+﻿<meta>
+    <info author="Ganan229#0833" />
+    <map src="fazenda-top.map" dimension="0"></map>
+
+	<script src="sGan.lua" type="server" />
+	<script src="cGan.lua" type="client"/>
+    <file src="vaca.mp3"/>
+
+	<file src="vaca.dff" />
+	<file src="vaca.col" />
+	<file src="vaca.txd" />
+
+
+	<file src="cavalo.dff" />
+	<file src="cavalo.col" />
+	<file src="cavalo.txd" />
+
+	<file src="galinha.dff" />
+	<file src="galinha.col" />
+	<file src="galinha.txd" />
+
+    <script src="removedor.lua" type="server" />
+</meta>

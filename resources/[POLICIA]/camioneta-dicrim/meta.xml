@@ -1,0 +1,7 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<meta>
+     <info author="Sr,Detp" type="misc" name="Skin" description="espero que os guste" />
+     <script src="client.lua" type="client" />
+     <file src="crv04.txd" />
+     <file src="crv04.dff" />
+</meta>
